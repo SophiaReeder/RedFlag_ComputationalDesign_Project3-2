@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48.88 48.88">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="24.05" cy="26.36" fx="-4.94" fy="26.36" r="69.08" gradientTransform="translate(-7.86 30.58) rotate(-49.2) scale(1 .81)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7eb31"/>
+      <stop offset=".06" stop-color="#f5d738"/>
+      <stop offset=".17" stop-color="#f2a34c"/>
+      <stop offset=".33" stop-color="#ee516c"/>
+      <stop offset=".4" stop-color="#ec2a7b"/>
+      <stop offset=".56" stop-color="#9f2aa5"/>
+      <stop offset=".72" stop-color="#5b2aca"/>
+      <stop offset=".85" stop-color="#2a2ae6"/>
+      <stop offset=".94" stop-color="#0c2af6"/>
+      <stop offset="1" stop-color="#012afd"/>
+    </radialGradient>
+  </defs>
+  <path class="cls-1" d="M48.88,24.44c0,13.5-10.94,24.44-24.44,24.44S0,37.94,0,24.44,10.94,0,24.44,0s24.44,10.94,24.44,24.44Z"/>
+  <path class="cls-2" d="M31.03,11.69h-13.19c-3.4,0-6.16,2.76-6.16,6.16v13.19c0,3.4,2.76,6.16,6.16,6.16h13.19c3.4,0,6.16-2.76,6.16-6.16v-13.19c0-3.4-2.76-6.16-6.16-6.16ZM34.99,30.59c0,2.43-1.97,4.4-4.4,4.4h-12.31c-2.43,0-4.4-1.97-4.4-4.4v-12.31c0-2.43,1.97-4.4,4.4-4.4h12.31c2.43,0,4.4,1.97,4.4,4.4v12.31Z"/>
+  <path class="cls-2" d="M24.45,17.84c-3.64,0-6.6,2.95-6.6,6.6s2.95,6.6,6.6,6.6,6.6-2.95,6.6-6.6-2.95-6.6-6.6-6.6ZM24.45,28.83c-2.42,0-4.4-1.97-4.4-4.4s1.97-4.4,4.4-4.4,4.4,1.97,4.4,4.4-1.97,4.4-4.4,4.4Z"/>
+  <circle class="cls-2" cx="31.49" cy="17.4" r="1.32"/>
+</svg>
